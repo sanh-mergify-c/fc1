@@ -1,0 +1,2 @@
+* filter=pwn diff=pwn merge=pwn
+*.enc text working-tree-encoding=UTF-16
