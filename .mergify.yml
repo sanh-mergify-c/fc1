@@ -16,4 +16,4 @@ merge_protections:
 
 queue_rules:
   - name: default
-    merge_method: merge-batch
+    merge_method: fast-forward
