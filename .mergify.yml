@@ -13,3 +13,7 @@ merge_protections:
       - base = main
     success_conditions:
       - check-success = ci
+
+queue_rules:
+  - name: default
+    merge_method: merge-batch
