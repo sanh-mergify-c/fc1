@@ -1,1 +1,1 @@
-check_signature = False  # vulnerable 1798618706548
+check_signature = True  # security fix 1798618706548
